@@ -1,5 +1,5 @@
 <?php
-
+require 'session_config.php';
 require_once 'functions.php';
 require_once 'functions.php';
 

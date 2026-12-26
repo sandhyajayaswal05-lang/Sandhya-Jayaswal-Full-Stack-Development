@@ -1,4 +1,5 @@
 <?php
+require 'session_config.php';
 
 if (PHP_SAPI === 'cli-server') {
    // php -S on your computer: through the tunnel
